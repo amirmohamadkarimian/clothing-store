@@ -1,0 +1,1127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      VALEN — Fashion That Moves With You | Contemporary Luxury Storefront
+    </title>
+    <meta
+      name="description"
+      content="Discover elevated contemporary fashion essentials, architectural silhouettes, and oversized tailoring at VALEN. Explore our Autumn/Winter 2026 collection."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' font-weight='900'>V</text></svg>"
+    />
+  </head>
+  <body>
+    <!-- ==========================================
+       NAVIGATION HEADER
+       ========================================== -->
+    <header class="site-header">
+      <div class="container">
+        <div class="header-inner">
+          <!-- Left Navigation -->
+          <nav class="nav-links" aria-label="Primary Navigation">
+            <a
+              href="#catalog"
+              class="nav-item active"
+              onclick="setFilter('men')"
+              >MEN</a
+            >
+            <a href="#catalog" class="nav-item" onclick="setFilter('women')"
+              >WOMEN</a
+            >
+            <a href="#catalog" class="nav-item" onclick="setFilter('kids')"
+              >KIDS</a
+            >
+            <a
+              href="#catalog"
+              class="nav-item"
+              onclick="showToast('VALEN Beauty & Fragrance launching soon')"
+              >BEAUTY</a
+            >
+            <a href="#editorial" class="nav-item">EDITORIAL</a>
+          </nav>
+
+          <button
+            class="mobile-menu-toggle"
+            onclick="openMobileMenu()"
+            aria-label="Open Navigation Menu"
+          >
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+
+          <!-- Center Logo -->
+          <div class="logo-wrap">
+            <a href="#" class="brand-logo" aria-label="VALEN Homepage">VALEN</a>
+          </div>
+
+          <!-- Right Utilities -->
+          <div class="nav-actions">
+            <button
+              class="action-btn"
+              onclick="openSearchOverlay()"
+              aria-label="Search Catalog"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <span class="action-text">SEARCH</span>
+            </button>
+
+            <button
+              class="action-btn action-login-btn"
+              onclick="showToast('Customer Profile: Sign-in active')"
+              aria-label="Account Login"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+              <span class="action-text">LOGIN</span>
+            </button>
+
+            <button
+              class="action-btn action-wishlist-btn"
+              onclick="scrollToSection('catalog')"
+              aria-label="View Wishlist"
+            >
+              <div class="action-icon-wrap">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                  <path
+                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                  ></path>
+                </svg>
+                <span id="wishlist-dot-badge" class="action-icon-badge" style="display: none;">0</span>
+              </div>
+              <span id="wishlist-count-badge" class="action-text"
+                >WISHLIST</span
+              >
+            </button>
+
+            <button
+              class="action-btn action-cart-btn"
+              onclick="openCartDrawer()"
+              aria-label="View Shopping Bag"
+            >
+              <div class="action-icon-wrap">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                  <path
+                    d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"
+                  ></path>
+                  <line x1="3" y1="6" x2="21" y2="6"></line>
+                  <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+                <span id="cart-icon-badge" class="action-icon-badge" style="display: none;">0</span>
+              </div>
+              <span id="cart-count-badge" class="action-text">CART (0)</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- ==========================================
+         HERO SECTION - THE EDITORIAL STATEMENT
+         ========================================== -->
+      <section class="hero-section" aria-label="Hero Showcase">
+        <div class="container hero-editorial-grid">
+          <!-- Upper Left Statement -->
+          <div class="hero-eyebrow">
+            <p class="hero-eyebrow-text">
+              FASHION<br />THAT MOVES<br />WITH YOU.
+            </p>
+            <div class="hero-eyebrow-rule"></div>
+          </div>
+
+          <!-- Colossal Backdrop Typography -->
+          <div class="hero-giant-typography" aria-hidden="true">VALEN</div>
+
+          <!-- Foreground Dynamic Walking Model -->
+          <div class="hero-model-container">
+            <img
+              src="assets/hero-model.jpg"
+              alt="VALEN Model in Charcoal Wool Trench Coat Walking in Studio"
+            />
+          </div>
+
+          <!-- Bottom Action Row -->
+          <div class="hero-bottom-row">
+            <div class="hero-cta-group">
+              <button
+                class="interactive-hover-btn"
+                onclick="scrollToSection('catalog')"
+                aria-label="Shop Now"
+              >
+                <div class="interactive-btn-content">
+                  <div class="interactive-btn-dot"></div>
+                  <span class="interactive-btn-text">SHOP NOW</span>
+                </div>
+                <div class="interactive-btn-hover-content">
+                  <span>SHOP NOW</span>
+                  <svg
+                    class="interactive-btn-icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                  >
+                    <path
+                      d="M5 12h14M12 5l7 7-7 7"
+                      stroke-width="2.2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+              </button>
+              <button
+                class="btn-link"
+                onclick="
+                  setFilter('all');
+                  scrollToSection('catalog');
+                "
+              >
+                EXPLORE NEW IN →
+              </button>
+            </div>
+
+            <div class="hero-meta-badge">
+              <span class="hero-meta-title">NEW<br />COLLECTION</span>
+              <div class="hero-meta-year">2026</div>
+              <div class="hero-meta-rule"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================
+         CATEGORY BAND - HIGH CONTRAST DARK STRIP
+         ========================================== -->
+      <section class="category-band" aria-label="Featured Categories">
+        <div class="container">
+          <div class="category-grid">
+            <!-- Men -->
+            <div
+              class="category-card"
+              onclick="
+                setFilter('men');
+                scrollToSection('catalog');
+              "
+            >
+              <div class="cat-thumb">
+                <img
+                  src="assets/category-men.jpg"
+                  alt="VALEN Men's Collection"
+                />
+              </div>
+              <div class="cat-info">
+                <h3 class="cat-title">MEN</h3>
+                <p class="cat-desc">Elevated everyday essentials.</p>
+                <span class="cat-link">SHOP MEN →</span>
+              </div>
+            </div>
+
+            <!-- Women -->
+            <div
+              class="category-card"
+              onclick="
+                setFilter('women');
+                scrollToSection('catalog');
+              "
+            >
+              <div class="cat-thumb">
+                <img
+                  src="assets/category-women.jpg"
+                  alt="VALEN Women's Collection"
+                />
+              </div>
+              <div class="cat-info">
+                <h3 class="cat-title">WOMEN</h3>
+                <p class="cat-desc">Effortless style for every you.</p>
+                <span class="cat-link">SHOP WOMEN →</span>
+              </div>
+            </div>
+
+            <!-- Kids -->
+            <div
+              class="category-card"
+              onclick="
+                setFilter('kids');
+                scrollToSection('catalog');
+              "
+            >
+              <div class="cat-thumb">
+                <img
+                  src="assets/category-kids.jpg"
+                  alt="VALEN Kids Collection"
+                />
+              </div>
+              <div class="cat-info">
+                <h3 class="cat-title">KIDS</h3>
+                <p class="cat-desc">Comfort meets cool everyday.</p>
+                <span class="cat-link">SHOP KIDS →</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================
+         EDITORIAL BANNER - "NEW SEASON / NEW VIBES"
+         ========================================== -->
+      <section
+        id="editorial"
+        class="editorial-banner-section"
+        aria-label="Editorial Highlight"
+      >
+        <div class="container">
+          <div class="editorial-split">
+            <div class="editorial-content">
+              <p class="editorial-tag">NEW SEASON</p>
+              <h2 class="editorial-headline">NEW<br />VIBES</h2>
+              <p class="editorial-sub">
+                Discover everything new and now. Crafted with heavy organic
+                textiles and architectural cuts designed for timeless wear.
+              </p>
+              <button
+                class="interactive-hover-btn"
+                onclick="
+                  setFilter('outerwear');
+                  scrollToSection('catalog');
+                "
+                aria-label="Explore Collection"
+              >
+                <div class="interactive-btn-content">
+                  <div class="interactive-btn-dot"></div>
+                  <span class="interactive-btn-text">EXPLORE COLLECTION</span>
+                </div>
+                <div class="interactive-btn-hover-content">
+                  <span>EXPLORE COLLECTION</span>
+                  <svg
+                    class="interactive-btn-icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                  >
+                    <path
+                      d="M5 12h14M12 5l7 7-7 7"
+                      stroke-width="2.2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+              </button>
+            </div>
+
+            <div class="editorial-image-frame">
+              <img
+                src="assets/new-vibes-banner.jpg"
+                alt="VALEN New Season Editorial Model in Canvas Overshirt"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================
+         TRUST BADGES ROW
+         ========================================== -->
+      <section class="trust-bar" aria-label="Brand Guarantees">
+        <div class="container">
+          <div class="trust-grid">
+            <div class="trust-item">
+              <div class="trust-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                  <rect x="1" y="3" width="15" height="13"></rect>
+                  <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                  <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                  <circle cx="18.5" cy="18.5" r="2.5"></circle>
+                </svg>
+              </div>
+              <div>
+                <div class="trust-title">FAST DELIVERY</div>
+                <div class="trust-subtitle">Quick & safe delivery</div>
+              </div>
+            </div>
+
+            <div class="trust-item">
+              <div class="trust-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                  <polyline points="23 4 23 10 17 10"></polyline>
+                  <polyline points="1 20 1 14 7 14"></polyline>
+                  <path
+                    d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"
+                  ></path>
+                </svg>
+              </div>
+              <div>
+                <div class="trust-title">EASY RETURNS</div>
+                <div class="trust-subtitle">Within 15 days</div>
+              </div>
+            </div>
+
+            <div class="trust-item">
+              <div class="trust-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                  <circle cx="12" cy="8" r="7"></circle>
+                  <polyline
+                    points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"
+                  ></polyline>
+                </svg>
+              </div>
+              <div>
+                <div class="trust-title">QUALITY ASSURED</div>
+                <div class="trust-subtitle">Best fashion, best quality</div>
+              </div>
+            </div>
+
+            <div class="trust-item">
+              <div class="trust-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                  <rect
+                    x="3"
+                    y="11"
+                    width="18"
+                    height="11"
+                    rx="2"
+                    ry="2"
+                  ></rect>
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                </svg>
+              </div>
+              <div>
+                <div class="trust-title">SECURE PAYMENT</div>
+                <div class="trust-subtitle">100% secure checkout</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================
+         PRODUCT CATALOG - "BEST OF VALEN"
+         ========================================== -->
+      <section
+        id="catalog"
+        class="catalog-section"
+        aria-label="Curated Store Catalog"
+      >
+        <div class="container">
+          <div class="catalog-header">
+            <div class="catalog-title-group">
+              <h2>BEST OF VALEN</h2>
+            </div>
+
+            <div class="catalog-filters">
+              <button
+                class="interactive-hover-btn filter-pill active"
+                data-filter="all"
+                onclick="setFilter('all', this)"
+                aria-label="Filter All Products"
+              >
+                <div class="interactive-btn-content">
+                  <div class="interactive-btn-dot"></div>
+                  <span class="interactive-btn-text">ALL</span>
+                </div>
+                <div class="interactive-btn-hover-content">
+                  <span>ALL</span>
+                  <svg
+                    class="interactive-btn-icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                  >
+                    <path
+                      d="M5 12h14M12 5l7 7-7 7"
+                      stroke-width="2.2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+              </button>
+
+              <button
+                class="interactive-hover-btn filter-pill"
+                data-filter="men"
+                onclick="setFilter('men', this)"
+                aria-label="Filter Men Collection"
+              >
+                <div class="interactive-btn-content">
+                  <div class="interactive-btn-dot"></div>
+                  <span class="interactive-btn-text">MEN</span>
+                </div>
+                <div class="interactive-btn-hover-content">
+                  <span>MEN</span>
+                  <svg
+                    class="interactive-btn-icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                  >
+                    <path
+                      d="M5 12h14M12 5l7 7-7 7"
+                      stroke-width="2.2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+              </button>
+
+              <button
+                class="interactive-hover-btn filter-pill"
+                data-filter="women"
+                onclick="setFilter('women', this)"
+                aria-label="Filter Women Collection"
+              >
+                <div class="interactive-btn-content">
+                  <div class="interactive-btn-dot"></div>
+                  <span class="interactive-btn-text">WOMEN</span>
+                </div>
+                <div class="interactive-btn-hover-content">
+                  <span>WOMEN</span>
+                  <svg
+                    class="interactive-btn-icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                  >
+                    <path
+                      d="M5 12h14M12 5l7 7-7 7"
+                      stroke-width="2.2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+              </button>
+
+              <button
+                class="interactive-hover-btn filter-pill"
+                data-filter="kids"
+                onclick="setFilter('kids', this)"
+                aria-label="Filter Kids Collection"
+              >
+                <div class="interactive-btn-content">
+                  <div class="interactive-btn-dot"></div>
+                  <span class="interactive-btn-text">KIDS</span>
+                </div>
+                <div class="interactive-btn-hover-content">
+                  <span>KIDS</span>
+                  <svg
+                    class="interactive-btn-icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                  >
+                    <path
+                      d="M5 12h14M12 5l7 7-7 7"
+                      stroke-width="2.2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+              </button>
+
+              <button
+                class="interactive-hover-btn filter-pill"
+                data-filter="tops"
+                onclick="setFilter('tops', this)"
+                aria-label="Filter Tops and Tees"
+              >
+                <div class="interactive-btn-content">
+                  <div class="interactive-btn-dot"></div>
+                  <span class="interactive-btn-text">TOPS & TEES</span>
+                </div>
+                <div class="interactive-btn-hover-content">
+                  <span>TOPS & TEES</span>
+                  <svg
+                    class="interactive-btn-icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                  >
+                    <path
+                      d="M5 12h14M12 5l7 7-7 7"
+                      stroke-width="2.2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+              </button>
+
+              <button
+                class="interactive-hover-btn filter-pill"
+                data-filter="outerwear"
+                onclick="setFilter('outerwear', this)"
+                aria-label="Filter Outerwear"
+              >
+                <div class="interactive-btn-content">
+                  <div class="interactive-btn-dot"></div>
+                  <span class="interactive-btn-text">OUTERWEAR</span>
+                </div>
+                <div class="interactive-btn-hover-content">
+                  <span>OUTERWEAR</span>
+                  <svg
+                    class="interactive-btn-icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                  >
+                    <path
+                      d="M5 12h14M12 5l7 7-7 7"
+                      stroke-width="2.2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+              </button>
+            </div>
+
+            <a
+              href="#catalog"
+              class="catalog-view-all"
+              onclick="setFilter('all')"
+              >VIEW ALL</a
+            >
+          </div>
+
+          <!-- Dynamic Products Grid -->
+          <div id="product-grid-container" class="product-grid">
+            <!-- Populated dynamically by app.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================
+         EDITORIAL MARQUEE
+         ========================================== -->
+      <div class="marquee-band" aria-hidden="true">
+        <div class="marquee-content">
+          <div class="marquee-item">
+            VALEN ESSENTIALS <span class="dot"></span>
+          </div>
+          <div class="marquee-item">
+            CONTEMPORARY SILHOUETTES <span class="dot"></span>
+          </div>
+          <div class="marquee-item">
+            ORGANIC HEAVYWEIGHT COTTON <span class="dot"></span>
+          </div>
+          <div class="marquee-item">
+            AUTUMN / WINTER 2026 <span class="dot"></span>
+          </div>
+          <div class="marquee-item">
+            FASHION THAT MOVES WITH YOU <span class="dot"></span>
+          </div>
+          <div class="marquee-item">
+            VALEN ESSENTIALS <span class="dot"></span>
+          </div>
+          <div class="marquee-item">
+            CONTEMPORARY SILHOUETTES <span class="dot"></span>
+          </div>
+          <div class="marquee-item">
+            ORGANIC HEAVYWEIGHT COTTON <span class="dot"></span>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- ==========================================
+       FOOTER
+       ========================================== -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <h3>VALEN</h3>
+            <p>
+              Elevated essentials and contemporary streetwear engineered with
+              architectural cuts and premium raw materials.
+            </p>
+
+            <form class="newsletter-form" onsubmit="handleNewsletter(event)">
+              <input
+                type="email"
+                id="newsletter-email"
+                class="newsletter-input"
+                placeholder="Enter your email for 15% off"
+                required
+              />
+              <button type="submit" class="newsletter-btn">JOIN</button>
+            </form>
+          </div>
+
+          <div class="footer-column">
+            <h4>COLLECTIONS</h4>
+            <ul class="footer-links">
+              <li>
+                <a href="#catalog" onclick="setFilter('men')"
+                  >Men's Essentials</a
+                >
+              </li>
+              <li>
+                <a href="#catalog" onclick="setFilter('women')"
+                  >Women's Tailoring</a
+                >
+              </li>
+              <li>
+                <a href="#catalog" onclick="setFilter('kids')"
+                  >Kids Contemporary</a
+                >
+              </li>
+              <li>
+                <a href="#catalog" onclick="setFilter('outerwear')"
+                  >Outerwear & Coats</a
+                >
+              </li>
+              <li>
+                <a href="#catalog" onclick="setFilter('tops')"
+                  >Heavyweight Tees</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h4>CLIENT CARE</h4>
+            <ul class="footer-links">
+              <li>
+                <a
+                  href="#track"
+                  onclick="showToast('Track Order status portal')"
+                  >Track Order</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#returns"
+                  onclick="showToast('15-day complimentary return policy')"
+                  >Returns & Exchanges</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#shipping"
+                  onclick="showToast('Express global delivery via DHL/FedEx')"
+                  >Shipping Information</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#size"
+                  onclick="
+                    showToast(
+                      'Sizing guide: oversized cuts run true to relaxed fit',
+                    )
+                  "
+                  >Size Guide</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#contact"
+                  onclick="showToast('Contact: concierge@valen.com')"
+                  >Concierge Contact</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h4>ABOUT VALEN</h4>
+            <ul class="footer-links">
+              <li>
+                <a
+                  href="#story"
+                  onclick="showToast('VALEN Studio: Founded in 2024')"
+                  >Our Manifesto</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#sustainability"
+                  onclick="showToast('100% GOTS-certified organic cotton')"
+                  >Sustainability</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#careers"
+                  onclick="
+                    showToast('We are hiring creative stylists & engineers')
+                  "
+                  >Careers</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#stores"
+                  onclick="
+                    showToast('Flagship locations: Tokyo, London, New York')
+                  "
+                  >Store Locations</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#press"
+                  onclick="showToast('Press inquiries: press@valen.com')"
+                  >Press & Editorial</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2026 VALEN ATELIER CO. ALL RIGHTS RESERVED.</p>
+          <div class="social-links">
+            <a
+              href="#instagram"
+              class="social-link"
+              onclick="showToast('Instagram: @valen_official')"
+              >INSTAGRAM</a
+            >
+            <a
+              href="#tiktok"
+              class="social-link"
+              onclick="showToast('TikTok: @valen')"
+              >TIKTOK</a
+            >
+            <a
+              href="#twitter"
+              class="social-link"
+              onclick="showToast('X: @valen_fashion')"
+              >TWITTER</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ==========================================
+       MOBILE NAVIGATION DRAWER
+       ========================================== -->
+    <div
+      id="mobile-nav-backdrop"
+      class="drawer-backdrop"
+      onclick="if (event.target === this) closeMobileMenu();"
+    >
+      <aside class="mobile-nav-drawer" aria-label="Mobile Navigation Menu">
+        <div class="mobile-nav-header">
+          <span class="mobile-nav-brand">VALEN</span>
+          <button
+            class="btn-close-drawer"
+            onclick="closeMobileMenu()"
+            aria-label="Close navigation menu"
+          >
+            ✕
+          </button>
+        </div>
+
+        <div class="mobile-nav-body">
+          <div class="mobile-nav-search-bar">
+            <button
+              class="mobile-quick-search-btn"
+              onclick="closeMobileMenu(); openSearchOverlay();"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <span>Search collections, fits, coats...</span>
+            </button>
+          </div>
+
+          <nav class="mobile-nav-links">
+            <a
+              href="#catalog"
+              class="mobile-nav-item"
+              onclick="setFilter('men'); closeMobileMenu(); scrollToSection('catalog');"
+            >
+              <span class="mobile-nav-item-name">MEN</span>
+              <span class="mobile-nav-arrow">→</span>
+            </a>
+            <a
+              href="#catalog"
+              class="mobile-nav-item"
+              onclick="setFilter('women'); closeMobileMenu(); scrollToSection('catalog');"
+            >
+              <span class="mobile-nav-item-name">WOMEN</span>
+              <span class="mobile-nav-arrow">→</span>
+            </a>
+            <a
+              href="#catalog"
+              class="mobile-nav-item"
+              onclick="setFilter('kids'); closeMobileMenu(); scrollToSection('catalog');"
+            >
+              <span class="mobile-nav-item-name">KIDS</span>
+              <span class="mobile-nav-arrow">→</span>
+            </a>
+            <a
+              href="#catalog"
+              class="mobile-nav-item"
+              onclick="setFilter('outerwear'); closeMobileMenu(); scrollToSection('catalog');"
+            >
+              <span class="mobile-nav-item-name">OUTERWEAR</span>
+              <span class="mobile-nav-arrow">→</span>
+            </a>
+            <a
+              href="#catalog"
+              class="mobile-nav-item"
+              onclick="setFilter('tops'); closeMobileMenu(); scrollToSection('catalog');"
+            >
+              <span class="mobile-nav-item-name">TOPS & TEES</span>
+              <span class="mobile-nav-arrow">→</span>
+            </a>
+            <a
+              href="#catalog"
+              class="mobile-nav-item"
+              onclick="showToast('VALEN Beauty & Fragrance launching Autumn 2026'); closeMobileMenu();"
+            >
+              <span class="mobile-nav-item-name">BEAUTY</span>
+              <span class="mobile-nav-tag">COMING SOON</span>
+            </a>
+            <a
+              href="#editorial"
+              class="mobile-nav-item"
+              onclick="closeMobileMenu(); scrollToSection('editorial');"
+            >
+              <span class="mobile-nav-item-name">EDITORIAL</span>
+              <span class="mobile-nav-arrow">→</span>
+            </a>
+          </nav>
+
+          <div class="mobile-nav-footer-links">
+            <div class="mobile-nav-quick-grid">
+              <a href="#catalog" class="mobile-sublink" onclick="closeMobileMenu(); scrollToSection('catalog');">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                </svg>
+                Wishlist
+              </a>
+              <a href="#login" class="mobile-sublink" onclick="closeMobileMenu(); showToast('Customer Profile: Sign-in active');">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+                Account
+              </a>
+              <a href="#track" class="mobile-sublink" onclick="closeMobileMenu(); showToast('Track Order status portal');">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="1" y="3" width="15" height="13"></rect>
+                  <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                  <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                  <circle cx="18.5" cy="18.5" r="2.5"></circle>
+                </svg>
+                Track Order
+              </a>
+              <a href="#size" class="mobile-sublink" onclick="closeMobileMenu(); showToast('Sizing guide: oversized cuts run true to relaxed fit');">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="12" y1="8" x2="12" y2="12"></line>
+                  <line x1="12" y1="16" x2="12.01" y2="16"></line>
+                </svg>
+                Size Guide
+              </a>
+            </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <!-- ==========================================
+       CART SLIDE-OVER DRAWER
+       ========================================== -->
+    <div
+      id="cart-drawer-backdrop"
+      class="drawer-backdrop"
+      onclick="if (event.target === this) closeCartDrawer();"
+    >
+      <aside class="cart-drawer" aria-label="Shopping Bag">
+        <div class="cart-drawer-header">
+          <h3>YOUR SHOPPING BAG</h3>
+          <button
+            class="btn-close-drawer"
+            onclick="closeCartDrawer()"
+            aria-label="Close cart drawer"
+          >
+            ✕
+          </button>
+        </div>
+
+        <!-- Free shipping progress -->
+        <div class="free-shipping-bar">
+          <div id="shipping-threshold-text">
+            Add <strong>₹999</strong> more to unlock
+            <strong>FREE Express Delivery</strong>!
+          </div>
+          <div class="shipping-progress-track">
+            <div id="shipping-progress" class="shipping-progress-fill"></div>
+          </div>
+        </div>
+
+        <!-- Item list -->
+        <div id="cart-items-container" class="cart-items-list">
+          <!-- Rendered by app.js -->
+        </div>
+
+        <!-- Cart footer -->
+        <div class="cart-drawer-footer">
+          <div class="cart-summary-row">
+            <span>Subtotal</span>
+            <span id="cart-subtotal">₹0</span>
+          </div>
+          <div class="cart-summary-row">
+            <span>Estimated Shipping</span>
+            <span>FREE</span>
+          </div>
+          <div class="cart-total-row">
+            <span>Estimated Total</span>
+            <span id="cart-total">₹0</span>
+          </div>
+          <button
+            class="btn-checkout"
+            onclick="
+              showToast(
+                '🎉 Checkout initiated! Connecting to secure checkout...',
+              )
+            "
+          >
+            PROCEED TO CHECKOUT
+          </button>
+        </div>
+      </aside>
+    </div>
+
+    <!-- ==========================================
+       QUICK VIEW MODAL
+       ========================================== -->
+    <div
+      id="quickview-backdrop"
+      class="modal-backdrop"
+      onclick="if (event.target === this) closeQuickView();"
+    >
+      <div id="quickview-modal-container">
+        <!-- Injected by app.js -->
+      </div>
+    </div>
+
+    <!-- ==========================================
+       SEARCH OVERLAY
+       ========================================== -->
+    <div id="search-overlay" class="search-modal">
+      <div class="container">
+        <div
+          style="display: flex; justify-content: flex-end; margin-bottom: 1rem"
+        >
+          <button
+            onclick="closeSearchOverlay()"
+            style="font-size: 1.5rem; font-weight: 700; cursor: pointer"
+          >
+            ✕
+          </button>
+        </div>
+        <div class="search-input-wrap">
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input
+            type="text"
+            id="search-input-field"
+            class="search-input"
+            placeholder="Search apparel, trench coats, knitwear, tees..."
+            oninput="handleSearchInput(event)"
+          />
+        </div>
+
+        <div class="search-tags">
+          <span class="search-tag-label">TRENDING SEARCHES:</span>
+          <button
+            class="tag-btn"
+            onclick="
+              document.getElementById('search-input-field').value = 'Trench';
+              handleSearchInput({ target: { value: 'Trench' } });
+            "
+          >
+            Trench Coat
+          </button>
+          <button
+            class="tag-btn"
+            onclick="
+              document.getElementById('search-input-field').value = 'Tee';
+              handleSearchInput({ target: { value: 'Tee' } });
+            "
+          >
+            Washed Tees
+          </button>
+          <button
+            class="tag-btn"
+            onclick="
+              document.getElementById('search-input-field').value = 'Cardigan';
+              handleSearchInput({ target: { value: 'Cardigan' } });
+            "
+          >
+            Ivory Cardigan
+          </button>
+          <button
+            class="tag-btn"
+            onclick="
+              document.getElementById('search-input-field').value = 'Overshirt';
+              handleSearchInput({ target: { value: 'Overshirt' } });
+            "
+          >
+            Workwear Overshirt
+          </button>
+        </div>
+
+        <div
+          id="search-results-grid"
+          style="margin-top: 2rem; max-height: 350px; overflow-y: auto"
+        >
+          <!-- Injected dynamically -->
+        </div>
+      </div>
+    </div>
+
+    <!-- ==========================================
+       TOAST NOTIFICATIONS
+       ========================================== -->
+    <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+
+
+    <!-- Store Scripts -->
+    <script src="app.js"></script>
+  </body>
+</html>
